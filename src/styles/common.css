@@ -1,0 +1,52 @@
+.container {
+  width: 70%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.btn {
+  padding: 10px;
+  font-size: 18px;
+  background: #333;
+  color: white;
+  border: none;
+}
+
+.btn-small {
+  padding: 6px 10px;
+  margin-right: 5px;
+  background: #333;
+  color: white;
+}
+
+.danger {
+  background: red;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
